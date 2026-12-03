@@ -1,0 +1,31 @@
+name: Import published JanusX plugin versions
+on:
+  push:
+    branches: [main]
+    paths: [.github/legacy-plugin-releases.json]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: legacy-plugin-releases
+  cancel-in-progress: false
+
+jobs:
+  import:
+    if: github.repository == 'TreeX-xx/JanusX-Plugins' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node scripts/import-legacy-releases.mjs
+        env:
+          GH_TOKEN: ${{ github.token }}

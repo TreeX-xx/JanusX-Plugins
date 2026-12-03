@@ -1,0 +1,114 @@
+[
+  {
+    "id": "official.blueprint",
+    "version": "1.0.10",
+    "desktopTag": "v0.9.12",
+    "bytes": 1948969,
+    "sha256": "96b1ed2cb9680959d343f3d9ccc1ec9a39fb9ffa8133bd2ce64ab9cdd52f734c"
+  },
+  {
+    "id": "official.cpa",
+    "version": "1.0.2",
+    "desktopTag": "v0.9.12",
+    "bytes": 638388,
+    "sha256": "d6339230bf7eed0bdd96f1281d265c8aaf282ac0e9561c233c2535b886530648"
+  },
+  {
+    "id": "official.docker",
+    "version": "1.0.2",
+    "desktopTag": "v0.9.12",
+    "bytes": 826893,
+    "sha256": "c551fe794c9c176ea2a1f478e37cc8039f3ab22e87fa5f0c0a2a156a13411b14"
+  },
+  {
+    "id": "official.figma",
+    "version": "0.1.0",
+    "desktopTag": "v0.9.12",
+    "bytes": 174089,
+    "sha256": "8d3d210bc0c1e91f92f442ae24d57b4db95e74ba9d667d404942194bc281f710"
+  },
+  {
+    "id": "official.personal-profile",
+    "version": "0.1.0",
+    "desktopTag": "v0.9.12",
+    "bytes": 468019,
+    "sha256": "0bc5e069204cb73bfd610c857953d00fd97dcc3f910e3533f505ef3c1ad3cfbc"
+  },
+  {
+    "id": "official.roundtable",
+    "version": "0.2.0",
+    "desktopTag": "v0.9.12",
+    "bytes": 3288,
+    "sha256": "3db195f7f1ae253022880ea07447b5ad04b4c466f946d93104dee591d7580cd4"
+  },
+  {
+    "id": "official.superagent",
+    "version": "0.1.1",
+    "desktopTag": "v0.9.12",
+    "bytes": 276991,
+    "sha256": "12d54b1356bff3296d8970c81bf2ab15fae6615187e00c03f5f7603422a3e582"
+  },
+  {
+    "id": "official.blueprint",
+    "version": "1.0.9",
+    "desktopTag": "v0.9.10",
+    "bytes": 1951042,
+    "sha256": "47d891ee83cfee5a3f25f1ea25b443e07b72daf3665251824eb87e6ffe018a6b"
+  },
+  {
+    "id": "official.cpa",
+    "version": "1.0.1",
+    "desktopTag": "v0.9.10",
+    "bytes": 635134,
+    "sha256": "17d63d174f57d3535280763b44d2500e8188ca062088f84e2b99b062c0879764"
+  },
+  {
+    "id": "official.docker",
+    "version": "1.0.1",
+    "desktopTag": "v0.9.10",
+    "bytes": 819124,
+    "sha256": "1795c97931e58faa6335a9dbc533a09c1aeb83bd7b38be2b195ef9212c7b4c11"
+  },
+  {
+    "id": "official.superagent",
+    "version": "0.1.0",
+    "desktopTag": "v0.9.10",
+    "bytes": 155008,
+    "sha256": "a421ad1a237abb0fee166816b1cb8773e67a8809e1fc39b389ae87018ef3dd9b"
+  },
+  {
+    "id": "official.blueprint",
+    "version": "1.0.8",
+    "desktopTag": "v0.9.8",
+    "bytes": 1800897,
+    "sha256": "a664e3f8322bb9bde7fe4928e09d7e71deb823a5344a19834601400d783e9c44"
+  },
+  {
+    "id": "official.cpa",
+    "version": "1.0.0",
+    "desktopTag": "v0.9.8",
+    "bytes": 623512,
+    "sha256": "cde94f0503f02becb46b94ed5caabc6a4db641a6d4990d2b7953bb65056460b4"
+  },
+  {
+    "id": "official.docker",
+    "version": "1.0.0",
+    "desktopTag": "v0.9.8",
+    "bytes": 811453,
+    "sha256": "ae2953b129e2f8546898fd52556f452d8ad89550313d5e50b7ace21f3c64717b"
+  },
+  {
+    "id": "official.blueprint",
+    "version": "1.0.6",
+    "desktopTag": "v0.9.5",
+    "bytes": 1800887,
+    "sha256": "011e7c6f5148ec7ebfafdae930037ad6be8ace2e3ac2a020a953cea198dfc735"
+  },
+  {
+    "id": "official.blueprint",
+    "version": "1.0.7",
+    "desktopTag": "blueprint-v1.0.7",
+    "bytes": 1800858,
+    "sha256": "9ab8053ea0aff73c7f42fa92708d20f0b1fe13a98a98800b853f66cc6fa41588"
+  }
+]
